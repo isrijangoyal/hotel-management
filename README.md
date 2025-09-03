@@ -41,7 +41,14 @@ It allows hotel staff to manage room bookings, food orders, billing, and checkou
    java Main
 
 ## Screenshots
-![Booking Screenshot](screenshots/booking.png)
+<img src="images/booking1.png" alt="App Screenshot" width="400"/>
+<img src="images/booking2.png" alt="App Screenshot" width="400"/>
+<img src="images/food-order1.png" alt="App Screenshot" width="400"/>
+<img src="images/food-order2.png" alt="App Screenshot" width="400"/>
+<img src="images/checkout.png" alt="App Screenshot" width="400"/>
+<img src="images/final-bill.png" alt="App Screenshot" width="400"/>
+
+
 
 
 ##  Future Improvements
